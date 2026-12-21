@@ -28,4 +28,4 @@ tools: MCP servers and utilities for AI coding agents, and small systems tools i
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/slimes-dev/) · nicolas.hidalgo@outlook.cl
+[slimes.dev](https://slimes.dev) · [LinkedIn](https://www.linkedin.com/in/slimes-dev/) · nicolas.hidalgo@outlook.cl
